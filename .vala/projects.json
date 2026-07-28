@@ -1,0 +1,8 @@
+{
+  "_about": "Registry for the /vala session command. One entry per project in THIS personal monorepo. Versioned here so it is backed up on GitHub. Same schema as the estate registry (syniti-dq-coe-projects/.vala/projects.json) — the estate collector reads both.",
+  "repo": "~/repos/claude-project-astrzelecka",
+  "repoBranch": "main",
+  "vaultIsGit": false,
+  "vaultSyncNote": "Obsidian vault (if you use one) is synced by Obsidian Sync/iCloud, not git — /vala only saves the notes, it does not commit/push the vault.",
+  "projects": []
+}

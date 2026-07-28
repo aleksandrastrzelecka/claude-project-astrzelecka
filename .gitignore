@@ -1,0 +1,28 @@
+# macOS / editor noise
+.DS_Store
+._*
+~$*
+
+# Secrets — never commit credentials, tokens, or local overrides (even in a private repo)
+settings.local.json
+.claude/settings.local.json
+.env
+.env.*
+secrets/
+credentials/
+*.secrets.md
+
+# Client-specific raw content — never publish
+**/*client-raw*
+**/client-data/
+**/private/
+
+# Python runtime artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor configs
+.vscode/
+.idea/
